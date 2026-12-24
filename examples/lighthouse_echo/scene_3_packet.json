@@ -1,0 +1,128 @@
+{
+  "scene_number": 3,
+  "title": "The Choice",
+  "mood": "paranoid",
+  "setting": "Subway car interior",
+  "beat": {
+    "scene_number": 3,
+    "title": "The Choice",
+    "mood": "paranoid",
+    "pacing": "fast",
+    "arc_position": "resolution",
+    "setting": "Subway car interior",
+    "characters_present": [
+      "Elena Vance"
+    ],
+    "visual_summary": "Elena hesitates, her hand hovering over the door handle. The radio message repeats, louder and clearer. She slowly backs away, realizing the danger. The scene ends with her ascending, leaving the train in darkness."
+  },
+  "script": {
+    "scene_number": 3,
+    "setting": "Subway car interior",
+    "action_lines": [
+      "Elena's hand hovers inches from the door handle.",
+      "The radio message repeats, louder and clearer, vibrating through the water.",
+      "Elena's eyes widen in realization as the voice commands her to retreat.",
+      "She slowly backs away, turning her back on the glowing train.",
+      "The hatch seals shut behind her as she ascends into the darkness."
+    ],
+    "dialogue": [
+      {
+        "character": "Elena Vance",
+        "line": "Never enter.",
+        "emotion": "panicked"
+      }
+    ]
+  },
+  "camera_plan": {
+    "scene_number": 3,
+    "shots": [
+      {
+        "shot_type": "close-up",
+        "angle": "low-angle",
+        "lens": "35mm anamorphic",
+        "camera_movement": "slow push-in",
+        "duration_sec": 2.5
+      },
+      {
+        "shot_type": "medium shot",
+        "angle": "eye-level",
+        "lens": "35mm anamorphic",
+        "camera_movement": "dolly back",
+        "duration_sec": 3.0
+      },
+      {
+        "shot_type": "wide shot",
+        "angle": "high-angle",
+        "lens": "35mm anamorphic",
+        "camera_movement": "crane up",
+        "duration_sec": 4.0
+      }
+    ],
+    "motion_prompt": "Cinematic underwater sequence with volumetric scattering. Elena Vance in full pressure suit, hand trembling near the glowing train door handle. Neon orange reflections dance on her weathered skin and salt-crusted hair. Deep navy background with bioluminescent teal highlights. Camera pushes in slowly on her intense eyes reflecting the dive light, then pulls back to reveal the sealing hatch. High contrast, dramatic key lighting with soft rim light cutting through the water."
+  },
+  "audio_plan": {
+    "scene_number": 3,
+    "voice_lines": [
+      {
+        "character": "Elena Vance",
+        "text": "Never enter.",
+        "voice": "calm but increasingly frantic, breathless underwater",
+        "start_sec": 0.0
+      }
+    ],
+    "cues": [
+      {
+        "cue_type": "ambience",
+        "description": "Distant, muffled subway rumble and water pressure sounds",
+        "start_sec": 0.0,
+        "duration_sec": 10.0,
+        "volume": 0.4
+      },
+      {
+        "cue_type": "sfx",
+        "description": "Radio message repeating louder and clearer through water",
+        "start_sec": 0.0,
+        "duration_sec": 3.0,
+        "volume": 0.6
+      },
+      {
+        "cue_type": "sfx",
+        "description": "Hatch sealing shut with a heavy metallic thud",
+        "start_sec": 4.5,
+        "duration_sec": 1.0,
+        "volume": 0.8
+      },
+      {
+        "cue_type": "music",
+        "description": "Low, dissonant drone building to a crescendo",
+        "start_sec": 0.0,
+        "duration_sec": 10.0,
+        "volume": 0.3
+      }
+    ],
+    "music_prompt": "Dark, dissonant underwater drone with rising tension and metallic percussion"
+  },
+  "edit_decision": {
+    "scene_number": 3,
+    "order": 3,
+    "cut_points": [
+      0.0,
+      2.5,
+      5.5,
+      9.5,
+      13.5
+    ],
+    "transition_type": "crossfade",
+    "pacing": "fast",
+    "duration_sec": 13.5,
+    "notes": "Resolution sequence with rapid pacing and crane pull-up to signify Elena's retreat and the final sealing of the hatch."
+  },
+  "image_prompt": "cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography. Palette: deep navy, neon orange, faded steel, bioluminescent teal. Lighting: motivated dramatic key lighting with soft rim light and volumetric underwater scattering. Characters: Elena Vance, 30s, weathered skin, salt-crusted hair tied back, intense eyes reflecting the dive light, wearing full pressure suit with reinforced helmet, custom dive mask, oxygen regulator. Elena hesitates, her hand hovering over the door handle. The radio message repeats, louder and clearer. She slowly backs away, realizing the danger. The scene ends with her ascending, leaving the train in darkness. Setting: Subway car interior. Mood: paranoid. Action: Elena's hand hovers inches from the door handle The radio message repeats, louder and clearer, vibrating through the water. Camera plan: close-up, low-angle, 35mm anamorphic, slow push-in; medium shot, eye-level, 35mm anamorphic, dolly back; wide shot, high-angle, 35mm anamorphic, crane up. Cinematic keyframe still, crisp focal subject, cohesive film lighting.",
+  "video_prompt": "Cinematic underwater sequence with volumetric scattering. Elena Vance in full pressure suit, hand trembling near the glowing train door handle. Neon orange reflections dance on her weathered skin and salt-crusted hair. Deep navy background with bioluminescent teal highlights. Camera pushes in slowly on her intense eyes reflecting the dive light, then pulls back to reveal the sealing hatch. High contrast, dramatic key lighting with soft rim light cutting through the water. cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography. Setting: Subway car interior. Mood: paranoid. Camera plan: close-up, low-angle, 35mm anamorphic, slow push-in; medium shot, eye-level, 35mm anamorphic, dolly back; wide shot, high-angle, 35mm anamorphic, crane up. Edit rhythm: fast pacing, crossfade transitions. Smooth temporal motion, consistent character identity from keyframe, cinematic camera.",
+  "image_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\images\\scene_3_keyframe.png",
+  "video_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\videos\\scene_3_video.mp4",
+  "audio_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\audio\\scene_3_audio.wav",
+  "keyframe_approved": true,
+  "status": "completed",
+  "error": ""
+}

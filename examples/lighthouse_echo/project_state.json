@@ -1,0 +1,828 @@
+{
+  "project_id": "default",
+  "movie_idea": "A lone deep-sea diver discovers a sunken subway train with its lights still on, and hears a radio message in her own voice warning her not to open the doors.",
+  "bible": {
+    "title": "The Subterranean Echo",
+    "logline": "A lone deep-sea diver descends into the Mariana Trench to retrieve a lost artifact, only to find a sunken subway train with its lights blazing, emitting a chilling radio broadcast in her own voice commanding her to never enter.",
+    "visual_style": "cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography",
+    "color_palette": [
+      "deep navy",
+      "neon orange",
+      "faded steel",
+      "bioluminescent teal"
+    ],
+    "lighting_style": "motivated dramatic key lighting with soft rim light and volumetric underwater scattering",
+    "aspect_ratio": "16:9",
+    "global_negative_prompt": "low quality, blurry, deformed hands, distorted face, watermark, logo, text overlay",
+    "characters": [
+      {
+        "name": "Elena Vance",
+        "appearance_tokens": "30s, weathered skin, salt-crusted hair tied back, intense eyes reflecting the dive light",
+        "wardrobe": "full pressure suit with reinforced helmet, custom dive mask, oxygen regulator",
+        "voice_hint": "calm but increasingly frantic, breathless underwater"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "scene_number": 1,
+      "title": "The Descent",
+      "mood": "suspenseful",
+      "pacing": "slow",
+      "arc_position": "setup",
+      "setting": "Deep ocean trench, approaching the wreck",
+      "characters_present": [
+        "Elena Vance"
+      ],
+      "visual_summary": "Elena descends through the crushing darkness of the trench. The camera follows her descent, revealing the faint glow of the sunken subway train below, its headlights piercing the black water like ghostly eyes."
+    },
+    {
+      "scene_number": 2,
+      "title": "The Discovery",
+      "mood": "terrifying",
+      "pacing": "medium",
+      "arc_position": "confrontation",
+      "setting": "Sunken subway car interior",
+      "characters_present": [
+        "Elena Vance"
+      ],
+      "visual_summary": "Elena breaches the hull of the subway car. Inside, the lights are still on, casting eerie shadows. She hears a radio message in her own voice warning her not to open the doors. The sound is distorted and echoing."
+    },
+    {
+      "scene_number": 3,
+      "title": "The Choice",
+      "mood": "paranoid",
+      "pacing": "fast",
+      "arc_position": "resolution",
+      "setting": "Subway car interior",
+      "characters_present": [
+        "Elena Vance"
+      ],
+      "visual_summary": "Elena hesitates, her hand hovering over the door handle. The radio message repeats, louder and clearer. She slowly backs away, realizing the danger. The scene ends with her ascending, leaving the train in darkness."
+    }
+  ],
+  "scripts": {
+    "1": {
+      "scene_number": 1,
+      "setting": "Deep ocean trench, approaching the wreck",
+      "action_lines": [
+        "The camera descends slowly through crushing darkness.",
+        "Elena Vance's pressure suit glows faintly against the black water.",
+        "Below, the ghostly headlights of a sunken subway train pierce the abyss.",
+        "Elena's breath fogs her custom dive mask as she approaches the wreck."
+      ],
+      "dialogue": []
+    },
+    "2": {
+      "scene_number": 2,
+      "setting": "Sunken subway car interior",
+      "action_lines": [
+        "Elena breaches the hull of the subway car with a sharp hiss.",
+        "Inside, the fluorescent lights buzz to life, casting long, eerie shadows.",
+        "Elena freezes, her hand gripping the regulator.",
+        "A distorted radio crackle fills the space, echoing off the metal walls."
+      ],
+      "dialogue": [
+        {
+          "character": "Elena Vance",
+          "line": "Don't open the doors.",
+          "emotion": "terrified"
+        }
+      ]
+    },
+    "3": {
+      "scene_number": 3,
+      "setting": "Subway car interior",
+      "action_lines": [
+        "Elena's hand hovers inches from the door handle.",
+        "The radio message repeats, louder and clearer, vibrating through the water.",
+        "Elena's eyes widen in realization as the voice commands her to retreat.",
+        "She slowly backs away, turning her back on the glowing train.",
+        "The hatch seals shut behind her as she ascends into the darkness."
+      ],
+      "dialogue": [
+        {
+          "character": "Elena Vance",
+          "line": "Never enter.",
+          "emotion": "panicked"
+        }
+      ]
+    }
+  },
+  "camera_plans": {
+    "1": {
+      "scene_number": 1,
+      "shots": [
+        {
+          "shot_type": "extreme long shot",
+          "angle": "low angle",
+          "lens": "35mm anamorphic",
+          "camera_movement": "slow forward dolly",
+          "duration_sec": 4.5
+        },
+        {
+          "shot_type": "medium shot",
+          "angle": "eye-level",
+          "lens": "35mm anamorphic",
+          "camera_movement": "slow push in",
+          "duration_sec": 3.0
+        },
+        {
+          "shot_type": "close up",
+          "angle": "dutch angle",
+          "lens": "35mm anamorphic",
+          "camera_movement": "static",
+          "duration_sec": 2.5
+        },
+        {
+          "shot_type": "wide shot",
+          "angle": "high angle",
+          "lens": "35mm anamorphic",
+          "camera_movement": "slow crane up",
+          "duration_sec": 5.0
+        }
+      ],
+      "motion_prompt": "Cinematic underwater descent through crushing navy darkness, 35mm anamorphic lens flares. Elena Vance in pressure suit descends slowly, bioluminescent teal light illuminating salt-crusted hair and reinforced helmet. Ghostly neon orange headlights of sunken subway train pierce the abyss below, creating volumetric scattering and high contrast. Camera moves with fluid, heavy water resistance, capturing the slow, deliberate approach to the wreck."
+    },
+    "2": {
+      "scene_number": 2,
+      "shots": [
+        {
+          "shot_type": "extreme close-up",
+          "angle": "low angle",
+          "lens": "35mm anamorphic",
+          "camera_movement": "slow push in",
+          "duration_sec": 2.5
+        },
+        {
+          "shot_type": "medium shot",
+          "angle": "eye-level",
+          "lens": "35mm anamorphic",
+          "camera_movement": "static",
+          "duration_sec": 4.0
+        },
+        {
+          "shot_type": "wide shot",
+          "angle": "high angle",
+          "lens": "35mm anamorphic",
+          "camera_movement": "slow dolly back",
+          "duration_sec": 3.5
+        },
+        {
+          "shot_type": "close up",
+          "angle": "dutch angle",
+          "lens": "35mm anamorphic",
+          "camera_movement": "handheld shake",
+          "duration_sec": 2.0
+        }
+      ],
+      "motion_prompt": "Cinematic underwater sequence with volumetric scattering of bioluminescent teal light piercing the hull. Elena Vance in full pressure suit breaches the sunken subway car; sharp hiss of decompression. Interior fluorescent lights buzz to life, casting long, distorted shadows against faded steel walls. Camera pushes slowly into the eerie interior, then pulls back to reveal the vast, dark expanse of the submerged car. Distorted radio crackle visualized as rippling sound waves in the water. High contrast neon orange reflections on Elena's weathered skin and helmet visor."
+    },
+    "3": {
+      "scene_number": 3,
+      "shots": [
+        {
+          "shot_type": "close-up",
+          "angle": "low-angle",
+          "lens": "35mm anamorphic",
+          "camera_movement": "slow push-in",
+          "duration_sec": 2.5
+        },
+        {
+          "shot_type": "medium shot",
+          "angle": "eye-level",
+          "lens": "35mm anamorphic",
+          "camera_movement": "dolly back",
+          "duration_sec": 3.0
+        },
+        {
+          "shot_type": "wide shot",
+          "angle": "high-angle",
+          "lens": "35mm anamorphic",
+          "camera_movement": "crane up",
+          "duration_sec": 4.0
+        }
+      ],
+      "motion_prompt": "Cinematic underwater sequence with volumetric scattering. Elena Vance in full pressure suit, hand trembling near the glowing train door handle. Neon orange reflections dance on her weathered skin and salt-crusted hair. Deep navy background with bioluminescent teal highlights. Camera pushes in slowly on her intense eyes reflecting the dive light, then pulls back to reveal the sealing hatch. High contrast, dramatic key lighting with soft rim light cutting through the water."
+    }
+  },
+  "audio_plans": {
+    "1": {
+      "scene_number": 1,
+      "voice_lines": [
+        {
+          "character": "Elena Vance",
+          "text": "It's... deeper than the schematics said.",
+          "voice": "calm but strained",
+          "start_sec": 0.0
+        },
+        {
+          "character": "Elena Vance",
+          "text": "The pressure... it's crushing the seals.",
+          "voice": "breathless, panicked",
+          "start_sec": 4.5
+        },
+        {
+          "character": "Elena Vance",
+          "text": "I can't... I can't hold my breath.",
+          "voice": "frantic, gasping",
+          "start_sec": 7.2
+        }
+      ],
+      "cues": [
+        {
+          "cue_type": "ambience",
+          "description": "Low-frequency rumble of deep ocean pressure",
+          "start_sec": 0.0,
+          "duration_sec": 12.0,
+          "volume": 0.3
+        },
+        {
+          "cue_type": "sfx",
+          "description": "Faint, ghostly headlights sweeping through darkness",
+          "start_sec": 2.0,
+          "duration_sec": 3.0,
+          "volume": 0.4
+        },
+        {
+          "cue_type": "sfx",
+          "description": "Bubbles escaping the pressure suit vents",
+          "start_sec": 0.0,
+          "duration_sec": 12.0,
+          "volume": 0.2
+        },
+        {
+          "cue_type": "sfx",
+          "description": "Rapid, irregular breathing fogging the mask",
+          "start_sec": 4.0,
+          "duration_sec": 8.0,
+          "volume": 0.5
+        },
+        {
+          "cue_type": "music",
+          "description": "Tense, dissonant strings building to a crescendo",
+          "start_sec": 0.0,
+          "duration_sec": 12.0,
+          "volume": 0.1
+        }
+      ],
+      "music_prompt": "Minimalist, dissonant cello and low brass with a slow, throbbing pulse to evoke claustrophobia and impending doom."
+    },
+    "2": {
+      "scene_number": 2,
+      "voice_lines": [
+        {
+          "character": "Elena Vance",
+          "text": "Don't open the doors.",
+          "voice": "calm but increasingly frantic, breathless underwater",
+          "start_sec": 0.0
+        }
+      ],
+      "cues": [
+        {
+          "cue_type": "sfx",
+          "description": "Sharp hiss of hull breach",
+          "start_sec": 0.0,
+          "duration_sec": 0.5,
+          "volume": 0.8
+        },
+        {
+          "cue_type": "ambience",
+          "description": "Buzzing fluorescent lights and distant water pressure",
+          "start_sec": 0.0,
+          "duration_sec": 10.0,
+          "volume": 0.4
+        },
+        {
+          "cue_type": "sfx",
+          "description": "Distorted radio crackle echoing off metal walls",
+          "start_sec": 0.5,
+          "duration_sec": 3.0,
+          "volume": 0.6
+        },
+        {
+          "cue_type": "ambience",
+          "description": "Heavy underwater breathing and heartbeats",
+          "start_sec": 1.0,
+          "duration_sec": 10.0,
+          "volume": 0.5
+        }
+      ],
+      "music_prompt": "Low-frequency drone with dissonant strings, building tension as Elena's breathing intensifies"
+    },
+    "3": {
+      "scene_number": 3,
+      "voice_lines": [
+        {
+          "character": "Elena Vance",
+          "text": "Never enter.",
+          "voice": "calm but increasingly frantic, breathless underwater",
+          "start_sec": 0.0
+        }
+      ],
+      "cues": [
+        {
+          "cue_type": "ambience",
+          "description": "Distant, muffled subway rumble and water pressure sounds",
+          "start_sec": 0.0,
+          "duration_sec": 10.0,
+          "volume": 0.4
+        },
+        {
+          "cue_type": "sfx",
+          "description": "Radio message repeating louder and clearer through water",
+          "start_sec": 0.0,
+          "duration_sec": 3.0,
+          "volume": 0.6
+        },
+        {
+          "cue_type": "sfx",
+          "description": "Hatch sealing shut with a heavy metallic thud",
+          "start_sec": 4.5,
+          "duration_sec": 1.0,
+          "volume": 0.8
+        },
+        {
+          "cue_type": "music",
+          "description": "Low, dissonant drone building to a crescendo",
+          "start_sec": 0.0,
+          "duration_sec": 10.0,
+          "volume": 0.3
+        }
+      ],
+      "music_prompt": "Dark, dissonant underwater drone with rising tension and metallic percussion"
+    }
+  },
+  "edit_plan": {
+    "decisions": [
+      {
+        "scene_number": 1,
+        "order": 1,
+        "cut_points": [
+          0.0,
+          4.5,
+          7.5,
+          10.0,
+          12.5
+        ],
+        "transition_type": "cut",
+        "pacing": "slow",
+        "duration_sec": 12.5,
+        "notes": "Establishing shot sequence with slow forward dolly and crane movement to emphasize depth and isolation."
+      },
+      {
+        "scene_number": 2,
+        "order": 2,
+        "cut_points": [
+          0.0,
+          2.5,
+          6.5,
+          9.5,
+          12.0
+        ],
+        "transition_type": "fade",
+        "pacing": "medium",
+        "duration_sec": 12.0,
+        "notes": "Interior sequence utilizing static shots and handheld shake to build tension during the radio message revelation."
+      },
+      {
+        "scene_number": 3,
+        "order": 3,
+        "cut_points": [
+          0.0,
+          2.5,
+          5.5,
+          9.5,
+          13.5
+        ],
+        "transition_type": "crossfade",
+        "pacing": "fast",
+        "duration_sec": 13.5,
+        "notes": "Resolution sequence with rapid pacing and crane pull-up to signify Elena's retreat and the final sealing of the hatch."
+      }
+    ],
+    "total_runtime_sec": 38.0,
+    "style_notes": "High contrast underwater cinematography utilizing 35mm anamorphic lenses with volumetric scattering. Color palette dominated by deep navy, bioluminescent teal, and ghostly neon orange reflections to enhance the suspenseful and terrifying mood."
+  },
+  "scenes": {
+    "1": {
+      "scene_number": 1,
+      "title": "The Descent",
+      "mood": "suspenseful",
+      "setting": "Deep ocean trench, approaching the wreck",
+      "beat": {
+        "scene_number": 1,
+        "title": "The Descent",
+        "mood": "suspenseful",
+        "pacing": "slow",
+        "arc_position": "setup",
+        "setting": "Deep ocean trench, approaching the wreck",
+        "characters_present": [
+          "Elena Vance"
+        ],
+        "visual_summary": "Elena descends through the crushing darkness of the trench. The camera follows her descent, revealing the faint glow of the sunken subway train below, its headlights piercing the black water like ghostly eyes."
+      },
+      "script": {
+        "scene_number": 1,
+        "setting": "Deep ocean trench, approaching the wreck",
+        "action_lines": [
+          "The camera descends slowly through crushing darkness.",
+          "Elena Vance's pressure suit glows faintly against the black water.",
+          "Below, the ghostly headlights of a sunken subway train pierce the abyss.",
+          "Elena's breath fogs her custom dive mask as she approaches the wreck."
+        ],
+        "dialogue": []
+      },
+      "camera_plan": {
+        "scene_number": 1,
+        "shots": [
+          {
+            "shot_type": "extreme long shot",
+            "angle": "low angle",
+            "lens": "35mm anamorphic",
+            "camera_movement": "slow forward dolly",
+            "duration_sec": 4.5
+          },
+          {
+            "shot_type": "medium shot",
+            "angle": "eye-level",
+            "lens": "35mm anamorphic",
+            "camera_movement": "slow push in",
+            "duration_sec": 3.0
+          },
+          {
+            "shot_type": "close up",
+            "angle": "dutch angle",
+            "lens": "35mm anamorphic",
+            "camera_movement": "static",
+            "duration_sec": 2.5
+          },
+          {
+            "shot_type": "wide shot",
+            "angle": "high angle",
+            "lens": "35mm anamorphic",
+            "camera_movement": "slow crane up",
+            "duration_sec": 5.0
+          }
+        ],
+        "motion_prompt": "Cinematic underwater descent through crushing navy darkness, 35mm anamorphic lens flares. Elena Vance in pressure suit descends slowly, bioluminescent teal light illuminating salt-crusted hair and reinforced helmet. Ghostly neon orange headlights of sunken subway train pierce the abyss below, creating volumetric scattering and high contrast. Camera moves with fluid, heavy water resistance, capturing the slow, deliberate approach to the wreck."
+      },
+      "audio_plan": {
+        "scene_number": 1,
+        "voice_lines": [
+          {
+            "character": "Elena Vance",
+            "text": "It's... deeper than the schematics said.",
+            "voice": "calm but strained",
+            "start_sec": 0.0
+          },
+          {
+            "character": "Elena Vance",
+            "text": "The pressure... it's crushing the seals.",
+            "voice": "breathless, panicked",
+            "start_sec": 4.5
+          },
+          {
+            "character": "Elena Vance",
+            "text": "I can't... I can't hold my breath.",
+            "voice": "frantic, gasping",
+            "start_sec": 7.2
+          }
+        ],
+        "cues": [
+          {
+            "cue_type": "ambience",
+            "description": "Low-frequency rumble of deep ocean pressure",
+            "start_sec": 0.0,
+            "duration_sec": 12.0,
+            "volume": 0.3
+          },
+          {
+            "cue_type": "sfx",
+            "description": "Faint, ghostly headlights sweeping through darkness",
+            "start_sec": 2.0,
+            "duration_sec": 3.0,
+            "volume": 0.4
+          },
+          {
+            "cue_type": "sfx",
+            "description": "Bubbles escaping the pressure suit vents",
+            "start_sec": 0.0,
+            "duration_sec": 12.0,
+            "volume": 0.2
+          },
+          {
+            "cue_type": "sfx",
+            "description": "Rapid, irregular breathing fogging the mask",
+            "start_sec": 4.0,
+            "duration_sec": 8.0,
+            "volume": 0.5
+          },
+          {
+            "cue_type": "music",
+            "description": "Tense, dissonant strings building to a crescendo",
+            "start_sec": 0.0,
+            "duration_sec": 12.0,
+            "volume": 0.1
+          }
+        ],
+        "music_prompt": "Minimalist, dissonant cello and low brass with a slow, throbbing pulse to evoke claustrophobia and impending doom."
+      },
+      "edit_decision": {
+        "scene_number": 1,
+        "order": 1,
+        "cut_points": [
+          0.0,
+          4.5,
+          7.5,
+          10.0,
+          12.5
+        ],
+        "transition_type": "cut",
+        "pacing": "slow",
+        "duration_sec": 12.5,
+        "notes": "Establishing shot sequence with slow forward dolly and crane movement to emphasize depth and isolation."
+      },
+      "image_prompt": "cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography. Palette: deep navy, neon orange, faded steel, bioluminescent teal. Lighting: motivated dramatic key lighting with soft rim light and volumetric underwater scattering. Characters: Elena Vance, 30s, weathered skin, salt-crusted hair tied back, intense eyes reflecting the dive light, wearing full pressure suit with reinforced helmet, custom dive mask, oxygen regulator. Elena descends through the crushing darkness of the trench. The camera follows her descent, revealing the faint glow of the sunken subway train below, its headlights piercing the black water like ghostly eyes. Setting: Deep ocean trench, approaching the wreck. Mood: suspenseful. Action: The camera descends slowly through crushing darkness Elena Vance's pressure suit glows faintly against the black water. Camera plan: extreme long shot, low angle, 35mm anamorphic, slow forward dolly; medium shot, eye-level, 35mm anamorphic, slow push in; close up, dutch angle, 35mm anamorphic, static; wide shot, high angle, 35mm anamorphic, slow crane up. Cinematic keyframe still, crisp focal subject, cohesive film lighting.",
+      "video_prompt": "Cinematic underwater descent through crushing navy darkness, 35mm anamorphic lens flares. Elena Vance in pressure suit descends slowly, bioluminescent teal light illuminating salt-crusted hair and reinforced helmet. Ghostly neon orange headlights of sunken subway train pierce the abyss below, creating volumetric scattering and high contrast. Camera moves with fluid, heavy water resistance, capturing the slow, deliberate approach to the wreck. cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography. Setting: Deep ocean trench, approaching the wreck. Mood: suspenseful. Camera plan: extreme long shot, low angle, 35mm anamorphic, slow forward dolly; medium shot, eye-level, 35mm anamorphic, slow push in; close up, dutch angle, 35mm anamorphic, static; wide shot, high angle, 35mm anamorphic, slow crane up. Edit rhythm: slow pacing, cut transitions. Smooth temporal motion, consistent character identity from keyframe, cinematic camera.",
+      "image_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\images\\scene_1_keyframe.png",
+      "video_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\videos\\scene_1_video.mp4",
+      "audio_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\audio\\scene_1_audio.wav",
+      "keyframe_approved": true,
+      "status": "completed",
+      "error": ""
+    },
+    "2": {
+      "scene_number": 2,
+      "title": "The Discovery",
+      "mood": "terrifying",
+      "setting": "Sunken subway car interior",
+      "beat": {
+        "scene_number": 2,
+        "title": "The Discovery",
+        "mood": "terrifying",
+        "pacing": "medium",
+        "arc_position": "confrontation",
+        "setting": "Sunken subway car interior",
+        "characters_present": [
+          "Elena Vance"
+        ],
+        "visual_summary": "Elena breaches the hull of the subway car. Inside, the lights are still on, casting eerie shadows. She hears a radio message in her own voice warning her not to open the doors. The sound is distorted and echoing."
+      },
+      "script": {
+        "scene_number": 2,
+        "setting": "Sunken subway car interior",
+        "action_lines": [
+          "Elena breaches the hull of the subway car with a sharp hiss.",
+          "Inside, the fluorescent lights buzz to life, casting long, eerie shadows.",
+          "Elena freezes, her hand gripping the regulator.",
+          "A distorted radio crackle fills the space, echoing off the metal walls."
+        ],
+        "dialogue": [
+          {
+            "character": "Elena Vance",
+            "line": "Don't open the doors.",
+            "emotion": "terrified"
+          }
+        ]
+      },
+      "camera_plan": {
+        "scene_number": 2,
+        "shots": [
+          {
+            "shot_type": "extreme close-up",
+            "angle": "low angle",
+            "lens": "35mm anamorphic",
+            "camera_movement": "slow push in",
+            "duration_sec": 2.5
+          },
+          {
+            "shot_type": "medium shot",
+            "angle": "eye-level",
+            "lens": "35mm anamorphic",
+            "camera_movement": "static",
+            "duration_sec": 4.0
+          },
+          {
+            "shot_type": "wide shot",
+            "angle": "high angle",
+            "lens": "35mm anamorphic",
+            "camera_movement": "slow dolly back",
+            "duration_sec": 3.5
+          },
+          {
+            "shot_type": "close up",
+            "angle": "dutch angle",
+            "lens": "35mm anamorphic",
+            "camera_movement": "handheld shake",
+            "duration_sec": 2.0
+          }
+        ],
+        "motion_prompt": "Cinematic underwater sequence with volumetric scattering of bioluminescent teal light piercing the hull. Elena Vance in full pressure suit breaches the sunken subway car; sharp hiss of decompression. Interior fluorescent lights buzz to life, casting long, distorted shadows against faded steel walls. Camera pushes slowly into the eerie interior, then pulls back to reveal the vast, dark expanse of the submerged car. Distorted radio crackle visualized as rippling sound waves in the water. High contrast neon orange reflections on Elena's weathered skin and helmet visor."
+      },
+      "audio_plan": {
+        "scene_number": 2,
+        "voice_lines": [
+          {
+            "character": "Elena Vance",
+            "text": "Don't open the doors.",
+            "voice": "calm but increasingly frantic, breathless underwater",
+            "start_sec": 0.0
+          }
+        ],
+        "cues": [
+          {
+            "cue_type": "sfx",
+            "description": "Sharp hiss of hull breach",
+            "start_sec": 0.0,
+            "duration_sec": 0.5,
+            "volume": 0.8
+          },
+          {
+            "cue_type": "ambience",
+            "description": "Buzzing fluorescent lights and distant water pressure",
+            "start_sec": 0.0,
+            "duration_sec": 10.0,
+            "volume": 0.4
+          },
+          {
+            "cue_type": "sfx",
+            "description": "Distorted radio crackle echoing off metal walls",
+            "start_sec": 0.5,
+            "duration_sec": 3.0,
+            "volume": 0.6
+          },
+          {
+            "cue_type": "ambience",
+            "description": "Heavy underwater breathing and heartbeats",
+            "start_sec": 1.0,
+            "duration_sec": 10.0,
+            "volume": 0.5
+          }
+        ],
+        "music_prompt": "Low-frequency drone with dissonant strings, building tension as Elena's breathing intensifies"
+      },
+      "edit_decision": {
+        "scene_number": 2,
+        "order": 2,
+        "cut_points": [
+          0.0,
+          2.5,
+          6.5,
+          9.5,
+          12.0
+        ],
+        "transition_type": "fade",
+        "pacing": "medium",
+        "duration_sec": 12.0,
+        "notes": "Interior sequence utilizing static shots and handheld shake to build tension during the radio message revelation."
+      },
+      "image_prompt": "cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography. Palette: deep navy, neon orange, faded steel, bioluminescent teal. Lighting: motivated dramatic key lighting with soft rim light and volumetric underwater scattering. Characters: Elena Vance, 30s, weathered skin, salt-crusted hair tied back, intense eyes reflecting the dive light, wearing full pressure suit with reinforced helmet, custom dive mask, oxygen regulator. Elena breaches the hull of the subway car. Inside, the lights are still on, casting eerie shadows. She hears a radio message in her own voice warning her not to open the doors. The sound is distorted and echoing. Setting: Sunken subway car interior. Mood: terrifying. Action: Elena breaches the hull of the subway car with a sharp hiss Inside, the fluorescent lights buzz to life, casting long, eerie shadows. Camera plan: extreme close-up, low angle, 35mm anamorphic, slow push in; medium shot, eye-level, 35mm anamorphic, static; wide shot, high angle, 35mm anamorphic, slow dolly back; close up, dutch angle, 35mm anamorphic, handheld shake. Cinematic keyframe still, crisp focal subject, cohesive film lighting.",
+      "video_prompt": "Cinematic underwater sequence with volumetric scattering of bioluminescent teal light piercing the hull. Elena Vance in full pressure suit breaches the sunken subway car; sharp hiss of decompression. Interior fluorescent lights buzz to life, casting long, distorted shadows against faded steel walls. Camera pushes slowly into the eerie interior, then pulls back to reveal the vast, dark expanse of the submerged car. Distorted radio crackle visualized as rippling sound waves in the water. High contrast neon orange reflections on Elena's weathered skin and helmet visor. cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography. Setting: Sunken subway car interior. Mood: terrifying. Camera plan: extreme close-up, low angle, 35mm anamorphic, slow push in; medium shot, eye-level, 35mm anamorphic, static; wide shot, high angle, 35mm anamorphic, slow dolly back; close up, dutch angle, 35mm anamorphic, handheld shake. Edit rhythm: medium pacing, fade transitions. Smooth temporal motion, consistent character identity from keyframe, cinematic camera.",
+      "image_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\images\\scene_2_keyframe.png",
+      "video_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\videos\\scene_2_video.mp4",
+      "audio_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\audio\\scene_2_audio.wav",
+      "keyframe_approved": true,
+      "status": "completed",
+      "error": ""
+    },
+    "3": {
+      "scene_number": 3,
+      "title": "The Choice",
+      "mood": "paranoid",
+      "setting": "Subway car interior",
+      "beat": {
+        "scene_number": 3,
+        "title": "The Choice",
+        "mood": "paranoid",
+        "pacing": "fast",
+        "arc_position": "resolution",
+        "setting": "Subway car interior",
+        "characters_present": [
+          "Elena Vance"
+        ],
+        "visual_summary": "Elena hesitates, her hand hovering over the door handle. The radio message repeats, louder and clearer. She slowly backs away, realizing the danger. The scene ends with her ascending, leaving the train in darkness."
+      },
+      "script": {
+        "scene_number": 3,
+        "setting": "Subway car interior",
+        "action_lines": [
+          "Elena's hand hovers inches from the door handle.",
+          "The radio message repeats, louder and clearer, vibrating through the water.",
+          "Elena's eyes widen in realization as the voice commands her to retreat.",
+          "She slowly backs away, turning her back on the glowing train.",
+          "The hatch seals shut behind her as she ascends into the darkness."
+        ],
+        "dialogue": [
+          {
+            "character": "Elena Vance",
+            "line": "Never enter.",
+            "emotion": "panicked"
+          }
+        ]
+      },
+      "camera_plan": {
+        "scene_number": 3,
+        "shots": [
+          {
+            "shot_type": "close-up",
+            "angle": "low-angle",
+            "lens": "35mm anamorphic",
+            "camera_movement": "slow push-in",
+            "duration_sec": 2.5
+          },
+          {
+            "shot_type": "medium shot",
+            "angle": "eye-level",
+            "lens": "35mm anamorphic",
+            "camera_movement": "dolly back",
+            "duration_sec": 3.0
+          },
+          {
+            "shot_type": "wide shot",
+            "angle": "high-angle",
+            "lens": "35mm anamorphic",
+            "camera_movement": "crane up",
+            "duration_sec": 4.0
+          }
+        ],
+        "motion_prompt": "Cinematic underwater sequence with volumetric scattering. Elena Vance in full pressure suit, hand trembling near the glowing train door handle. Neon orange reflections dance on her weathered skin and salt-crusted hair. Deep navy background with bioluminescent teal highlights. Camera pushes in slowly on her intense eyes reflecting the dive light, then pulls back to reveal the sealing hatch. High contrast, dramatic key lighting with soft rim light cutting through the water."
+      },
+      "audio_plan": {
+        "scene_number": 3,
+        "voice_lines": [
+          {
+            "character": "Elena Vance",
+            "text": "Never enter.",
+            "voice": "calm but increasingly frantic, breathless underwater",
+            "start_sec": 0.0
+          }
+        ],
+        "cues": [
+          {
+            "cue_type": "ambience",
+            "description": "Distant, muffled subway rumble and water pressure sounds",
+            "start_sec": 0.0,
+            "duration_sec": 10.0,
+            "volume": 0.4
+          },
+          {
+            "cue_type": "sfx",
+            "description": "Radio message repeating louder and clearer through water",
+            "start_sec": 0.0,
+            "duration_sec": 3.0,
+            "volume": 0.6
+          },
+          {
+            "cue_type": "sfx",
+            "description": "Hatch sealing shut with a heavy metallic thud",
+            "start_sec": 4.5,
+            "duration_sec": 1.0,
+            "volume": 0.8
+          },
+          {
+            "cue_type": "music",
+            "description": "Low, dissonant drone building to a crescendo",
+            "start_sec": 0.0,
+            "duration_sec": 10.0,
+            "volume": 0.3
+          }
+        ],
+        "music_prompt": "Dark, dissonant underwater drone with rising tension and metallic percussion"
+      },
+      "edit_decision": {
+        "scene_number": 3,
+        "order": 3,
+        "cut_points": [
+          0.0,
+          2.5,
+          5.5,
+          9.5,
+          13.5
+        ],
+        "transition_type": "crossfade",
+        "pacing": "fast",
+        "duration_sec": 13.5,
+        "notes": "Resolution sequence with rapid pacing and crane pull-up to signify Elena's retreat and the final sealing of the hatch."
+      },
+      "image_prompt": "cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography. Palette: deep navy, neon orange, faded steel, bioluminescent teal. Lighting: motivated dramatic key lighting with soft rim light and volumetric underwater scattering. Characters: Elena Vance, 30s, weathered skin, salt-crusted hair tied back, intense eyes reflecting the dive light, wearing full pressure suit with reinforced helmet, custom dive mask, oxygen regulator. Elena hesitates, her hand hovering over the door handle. The radio message repeats, louder and clearer. She slowly backs away, realizing the danger. The scene ends with her ascending, leaving the train in darkness. Setting: Subway car interior. Mood: paranoid. Action: Elena's hand hovers inches from the door handle The radio message repeats, louder and clearer, vibrating through the water. Camera plan: close-up, low-angle, 35mm anamorphic, slow push-in; medium shot, eye-level, 35mm anamorphic, dolly back; wide shot, high-angle, 35mm anamorphic, crane up. Cinematic keyframe still, crisp focal subject, cohesive film lighting.",
+      "video_prompt": "Cinematic underwater sequence with volumetric scattering. Elena Vance in full pressure suit, hand trembling near the glowing train door handle. Neon orange reflections dance on her weathered skin and salt-crusted hair. Deep navy background with bioluminescent teal highlights. Camera pushes in slowly on her intense eyes reflecting the dive light, then pulls back to reveal the sealing hatch. High contrast, dramatic key lighting with soft rim light cutting through the water. cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography. Setting: Subway car interior. Mood: paranoid. Camera plan: close-up, low-angle, 35mm anamorphic, slow push-in; medium shot, eye-level, 35mm anamorphic, dolly back; wide shot, high-angle, 35mm anamorphic, crane up. Edit rhythm: fast pacing, crossfade transitions. Smooth temporal motion, consistent character identity from keyframe, cinematic camera.",
+      "image_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\images\\scene_3_keyframe.png",
+      "video_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\videos\\scene_3_video.mp4",
+      "audio_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\audio\\scene_3_audio.wav",
+      "keyframe_approved": true,
+      "status": "completed",
+      "error": ""
+    }
+  },
+  "stages": {
+    "story": "completed",
+    "planning": "completed",
+    "keyframes": "completed",
+    "media": "completed",
+    "assembly": "completed"
+  },
+  "final_movie_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\final_movie.mp4",
+  "error": "",
+  "updated_at": "2026-12-24T00:30:39.194027+00:00"
+}

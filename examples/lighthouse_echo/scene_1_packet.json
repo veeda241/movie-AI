@@ -1,0 +1,147 @@
+{
+  "scene_number": 1,
+  "title": "The Descent",
+  "mood": "suspenseful",
+  "setting": "Deep ocean trench, approaching the wreck",
+  "beat": {
+    "scene_number": 1,
+    "title": "The Descent",
+    "mood": "suspenseful",
+    "pacing": "slow",
+    "arc_position": "setup",
+    "setting": "Deep ocean trench, approaching the wreck",
+    "characters_present": [
+      "Elena Vance"
+    ],
+    "visual_summary": "Elena descends through the crushing darkness of the trench. The camera follows her descent, revealing the faint glow of the sunken subway train below, its headlights piercing the black water like ghostly eyes."
+  },
+  "script": {
+    "scene_number": 1,
+    "setting": "Deep ocean trench, approaching the wreck",
+    "action_lines": [
+      "The camera descends slowly through crushing darkness.",
+      "Elena Vance's pressure suit glows faintly against the black water.",
+      "Below, the ghostly headlights of a sunken subway train pierce the abyss.",
+      "Elena's breath fogs her custom dive mask as she approaches the wreck."
+    ],
+    "dialogue": []
+  },
+  "camera_plan": {
+    "scene_number": 1,
+    "shots": [
+      {
+        "shot_type": "extreme long shot",
+        "angle": "low angle",
+        "lens": "35mm anamorphic",
+        "camera_movement": "slow forward dolly",
+        "duration_sec": 4.5
+      },
+      {
+        "shot_type": "medium shot",
+        "angle": "eye-level",
+        "lens": "35mm anamorphic",
+        "camera_movement": "slow push in",
+        "duration_sec": 3.0
+      },
+      {
+        "shot_type": "close up",
+        "angle": "dutch angle",
+        "lens": "35mm anamorphic",
+        "camera_movement": "static",
+        "duration_sec": 2.5
+      },
+      {
+        "shot_type": "wide shot",
+        "angle": "high angle",
+        "lens": "35mm anamorphic",
+        "camera_movement": "slow crane up",
+        "duration_sec": 5.0
+      }
+    ],
+    "motion_prompt": "Cinematic underwater descent through crushing navy darkness, 35mm anamorphic lens flares. Elena Vance in pressure suit descends slowly, bioluminescent teal light illuminating salt-crusted hair and reinforced helmet. Ghostly neon orange headlights of sunken subway train pierce the abyss below, creating volumetric scattering and high contrast. Camera moves with fluid, heavy water resistance, capturing the slow, deliberate approach to the wreck."
+  },
+  "audio_plan": {
+    "scene_number": 1,
+    "voice_lines": [
+      {
+        "character": "Elena Vance",
+        "text": "It's... deeper than the schematics said.",
+        "voice": "calm but strained",
+        "start_sec": 0.0
+      },
+      {
+        "character": "Elena Vance",
+        "text": "The pressure... it's crushing the seals.",
+        "voice": "breathless, panicked",
+        "start_sec": 4.5
+      },
+      {
+        "character": "Elena Vance",
+        "text": "I can't... I can't hold my breath.",
+        "voice": "frantic, gasping",
+        "start_sec": 7.2
+      }
+    ],
+    "cues": [
+      {
+        "cue_type": "ambience",
+        "description": "Low-frequency rumble of deep ocean pressure",
+        "start_sec": 0.0,
+        "duration_sec": 12.0,
+        "volume": 0.3
+      },
+      {
+        "cue_type": "sfx",
+        "description": "Faint, ghostly headlights sweeping through darkness",
+        "start_sec": 2.0,
+        "duration_sec": 3.0,
+        "volume": 0.4
+      },
+      {
+        "cue_type": "sfx",
+        "description": "Bubbles escaping the pressure suit vents",
+        "start_sec": 0.0,
+        "duration_sec": 12.0,
+        "volume": 0.2
+      },
+      {
+        "cue_type": "sfx",
+        "description": "Rapid, irregular breathing fogging the mask",
+        "start_sec": 4.0,
+        "duration_sec": 8.0,
+        "volume": 0.5
+      },
+      {
+        "cue_type": "music",
+        "description": "Tense, dissonant strings building to a crescendo",
+        "start_sec": 0.0,
+        "duration_sec": 12.0,
+        "volume": 0.1
+      }
+    ],
+    "music_prompt": "Minimalist, dissonant cello and low brass with a slow, throbbing pulse to evoke claustrophobia and impending doom."
+  },
+  "edit_decision": {
+    "scene_number": 1,
+    "order": 1,
+    "cut_points": [
+      0.0,
+      4.5,
+      7.5,
+      10.0,
+      12.5
+    ],
+    "transition_type": "cut",
+    "pacing": "slow",
+    "duration_sec": 12.5,
+    "notes": "Establishing shot sequence with slow forward dolly and crane movement to emphasize depth and isolation."
+  },
+  "image_prompt": "cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography. Palette: deep navy, neon orange, faded steel, bioluminescent teal. Lighting: motivated dramatic key lighting with soft rim light and volumetric underwater scattering. Characters: Elena Vance, 30s, weathered skin, salt-crusted hair tied back, intense eyes reflecting the dive light, wearing full pressure suit with reinforced helmet, custom dive mask, oxygen regulator. Elena descends through the crushing darkness of the trench. The camera follows her descent, revealing the faint glow of the sunken subway train below, its headlights piercing the black water like ghostly eyes. Setting: Deep ocean trench, approaching the wreck. Mood: suspenseful. Action: The camera descends slowly through crushing darkness Elena Vance's pressure suit glows faintly against the black water. Camera plan: extreme long shot, low angle, 35mm anamorphic, slow forward dolly; medium shot, eye-level, 35mm anamorphic, slow push in; close up, dutch angle, 35mm anamorphic, static; wide shot, high angle, 35mm anamorphic, slow crane up. Cinematic keyframe still, crisp focal subject, cohesive film lighting.",
+  "video_prompt": "Cinematic underwater descent through crushing navy darkness, 35mm anamorphic lens flares. Elena Vance in pressure suit descends slowly, bioluminescent teal light illuminating salt-crusted hair and reinforced helmet. Ghostly neon orange headlights of sunken subway train pierce the abyss below, creating volumetric scattering and high contrast. Camera moves with fluid, heavy water resistance, capturing the slow, deliberate approach to the wreck. cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography. Setting: Deep ocean trench, approaching the wreck. Mood: suspenseful. Camera plan: extreme long shot, low angle, 35mm anamorphic, slow forward dolly; medium shot, eye-level, 35mm anamorphic, slow push in; close up, dutch angle, 35mm anamorphic, static; wide shot, high angle, 35mm anamorphic, slow crane up. Edit rhythm: slow pacing, cut transitions. Smooth temporal motion, consistent character identity from keyframe, cinematic camera.",
+  "image_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\images\\scene_1_keyframe.png",
+  "video_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\videos\\scene_1_video.mp4",
+  "audio_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\audio\\scene_1_audio.wav",
+  "keyframe_approved": true,
+  "status": "completed",
+  "error": ""
+}

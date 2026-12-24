@@ -1,0 +1,134 @@
+{
+  "scene_number": 2,
+  "title": "The Discovery",
+  "mood": "terrifying",
+  "setting": "Sunken subway car interior",
+  "beat": {
+    "scene_number": 2,
+    "title": "The Discovery",
+    "mood": "terrifying",
+    "pacing": "medium",
+    "arc_position": "confrontation",
+    "setting": "Sunken subway car interior",
+    "characters_present": [
+      "Elena Vance"
+    ],
+    "visual_summary": "Elena breaches the hull of the subway car. Inside, the lights are still on, casting eerie shadows. She hears a radio message in her own voice warning her not to open the doors. The sound is distorted and echoing."
+  },
+  "script": {
+    "scene_number": 2,
+    "setting": "Sunken subway car interior",
+    "action_lines": [
+      "Elena breaches the hull of the subway car with a sharp hiss.",
+      "Inside, the fluorescent lights buzz to life, casting long, eerie shadows.",
+      "Elena freezes, her hand gripping the regulator.",
+      "A distorted radio crackle fills the space, echoing off the metal walls."
+    ],
+    "dialogue": [
+      {
+        "character": "Elena Vance",
+        "line": "Don't open the doors.",
+        "emotion": "terrified"
+      }
+    ]
+  },
+  "camera_plan": {
+    "scene_number": 2,
+    "shots": [
+      {
+        "shot_type": "extreme close-up",
+        "angle": "low angle",
+        "lens": "35mm anamorphic",
+        "camera_movement": "slow push in",
+        "duration_sec": 2.5
+      },
+      {
+        "shot_type": "medium shot",
+        "angle": "eye-level",
+        "lens": "35mm anamorphic",
+        "camera_movement": "static",
+        "duration_sec": 4.0
+      },
+      {
+        "shot_type": "wide shot",
+        "angle": "high angle",
+        "lens": "35mm anamorphic",
+        "camera_movement": "slow dolly back",
+        "duration_sec": 3.5
+      },
+      {
+        "shot_type": "close up",
+        "angle": "dutch angle",
+        "lens": "35mm anamorphic",
+        "camera_movement": "handheld shake",
+        "duration_sec": 2.0
+      }
+    ],
+    "motion_prompt": "Cinematic underwater sequence with volumetric scattering of bioluminescent teal light piercing the hull. Elena Vance in full pressure suit breaches the sunken subway car; sharp hiss of decompression. Interior fluorescent lights buzz to life, casting long, distorted shadows against faded steel walls. Camera pushes slowly into the eerie interior, then pulls back to reveal the vast, dark expanse of the submerged car. Distorted radio crackle visualized as rippling sound waves in the water. High contrast neon orange reflections on Elena's weathered skin and helmet visor."
+  },
+  "audio_plan": {
+    "scene_number": 2,
+    "voice_lines": [
+      {
+        "character": "Elena Vance",
+        "text": "Don't open the doors.",
+        "voice": "calm but increasingly frantic, breathless underwater",
+        "start_sec": 0.0
+      }
+    ],
+    "cues": [
+      {
+        "cue_type": "sfx",
+        "description": "Sharp hiss of hull breach",
+        "start_sec": 0.0,
+        "duration_sec": 0.5,
+        "volume": 0.8
+      },
+      {
+        "cue_type": "ambience",
+        "description": "Buzzing fluorescent lights and distant water pressure",
+        "start_sec": 0.0,
+        "duration_sec": 10.0,
+        "volume": 0.4
+      },
+      {
+        "cue_type": "sfx",
+        "description": "Distorted radio crackle echoing off metal walls",
+        "start_sec": 0.5,
+        "duration_sec": 3.0,
+        "volume": 0.6
+      },
+      {
+        "cue_type": "ambience",
+        "description": "Heavy underwater breathing and heartbeats",
+        "start_sec": 1.0,
+        "duration_sec": 10.0,
+        "volume": 0.5
+      }
+    ],
+    "music_prompt": "Low-frequency drone with dissonant strings, building tension as Elena's breathing intensifies"
+  },
+  "edit_decision": {
+    "scene_number": 2,
+    "order": 2,
+    "cut_points": [
+      0.0,
+      2.5,
+      6.5,
+      9.5,
+      12.0
+    ],
+    "transition_type": "fade",
+    "pacing": "medium",
+    "duration_sec": 12.0,
+    "notes": "Interior sequence utilizing static shots and handheld shake to build tension during the radio message revelation."
+  },
+  "image_prompt": "cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography. Palette: deep navy, neon orange, faded steel, bioluminescent teal. Lighting: motivated dramatic key lighting with soft rim light and volumetric underwater scattering. Characters: Elena Vance, 30s, weathered skin, salt-crusted hair tied back, intense eyes reflecting the dive light, wearing full pressure suit with reinforced helmet, custom dive mask, oxygen regulator. Elena breaches the hull of the subway car. Inside, the lights are still on, casting eerie shadows. She hears a radio message in her own voice warning her not to open the doors. The sound is distorted and echoing. Setting: Sunken subway car interior. Mood: terrifying. Action: Elena breaches the hull of the subway car with a sharp hiss Inside, the fluorescent lights buzz to life, casting long, eerie shadows. Camera plan: extreme close-up, low angle, 35mm anamorphic, slow push in; medium shot, eye-level, 35mm anamorphic, static; wide shot, high angle, 35mm anamorphic, slow dolly back; close up, dutch angle, 35mm anamorphic, handheld shake. Cinematic keyframe still, crisp focal subject, cohesive film lighting.",
+  "video_prompt": "Cinematic underwater sequence with volumetric scattering of bioluminescent teal light piercing the hull. Elena Vance in full pressure suit breaches the sunken subway car; sharp hiss of decompression. Interior fluorescent lights buzz to life, casting long, distorted shadows against faded steel walls. Camera pushes slowly into the eerie interior, then pulls back to reveal the vast, dark expanse of the submerged car. Distorted radio crackle visualized as rippling sound waves in the water. High contrast neon orange reflections on Elena's weathered skin and helmet visor. cinematic live-action film, 35mm anamorphic lens, high contrast underwater cinematography. Setting: Sunken subway car interior. Mood: terrifying. Camera plan: extreme close-up, low angle, 35mm anamorphic, slow push in; medium shot, eye-level, 35mm anamorphic, static; wide shot, high angle, 35mm anamorphic, slow dolly back; close up, dutch angle, 35mm anamorphic, handheld shake. Edit rhythm: medium pacing, fade transitions. Smooth temporal motion, consistent character identity from keyframe, cinematic camera.",
+  "image_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\images\\scene_2_keyframe.png",
+  "video_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\videos\\scene_2_video.mp4",
+  "audio_path": "C:\\Users\\Vyas S\\.gemini\\antigravity-cli\\movie-AI\\output\\audio\\scene_2_audio.wav",
+  "keyframe_approved": true,
+  "status": "completed",
+  "error": ""
+}
