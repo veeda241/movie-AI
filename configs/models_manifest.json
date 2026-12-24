@@ -1,0 +1,41 @@
+{
+  "note": "Model weights (~10.30 GB total) exceed GitHub's 100 MB git limit and 2 GB LFS Free/Release per-file limit, so they are kept out of git (models/ is in .gitignore). Run scripts/download_wan22_models.ps1 and Colibri setup (bonsai-9b) to fetch them locally.",
+  "models": [
+    {
+      "name": "Ternary-Bonsai-2-9B-Q2_0",
+      "role": "LLM planning agents (Colibri v2.4.0 CUDA)",
+      "repo": "prism-ml/Ternary-Bonsai-2-9B-gguf",
+      "filename": "Ternary-Bonsai-2-9B-Q2_0.gguf",
+      "local_path": "models/llm/bonsai-9b/Ternary-Bonsai-2-9B-Q2_0.gguf",
+      "size_gb": 2.38,
+      "license": "Apache-2.0 (attribution: 'Created using Bonsai by Prism ML')"
+    },
+    {
+      "name": "Wan2.2-TI2V-5B-Q4_K_M",
+      "role": "Image-to-Video / Text-to-Video diffusion model (ComfyUI-GGUF)",
+      "repo": "unsloth/Wan2.2-TI2V-5B-GGUF",
+      "filename": "Wan2.2-TI2V-5B-Q4_K_M.gguf",
+      "local_path": "models/unet/Wan2.2-TI2V-5B-Q4_K_M.gguf",
+      "size_gb": 3.20,
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Wan2.2_VAE",
+      "role": "Wan2.2 video VAE (ComfyUI)",
+      "repo": "unsloth/Wan2.2-TI2V-5B-GGUF",
+      "filename": "VAE/Wan2.2_VAE.safetensors",
+      "local_path": "models/vae/Wan2.2_VAE.safetensors",
+      "size_gb": 1.31,
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "umt5-xxl-encoder-Q4_K_M",
+      "role": "Wan2.2 quantized text encoder (ComfyUI-GGUF CLIPLoaderGGUF)",
+      "repo": "city96/umt5-xxl-encoder-gguf",
+      "filename": "umt5-xxl-encoder-Q4_K_M.gguf",
+      "local_path": "models/text_encoders/umt5-xxl-encoder-Q4_K_M.gguf",
+      "size_gb": 3.40,
+      "license": "Apache-2.0"
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 __pycache__/
 *.pyc
-movie_pipeline/output/
+.pytest_cache/
+output/
+models/
 .venv/
 .streamlit/
 Thumbs.db

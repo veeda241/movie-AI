@@ -1,7 +1,9 @@
+edge-tts
 huggingface_hub
 imageio
 imageio-ffmpeg
 numpy
 Pillow
+pydantic>=2.0
 requests
 streamlit
