@@ -29,4 +29,4 @@ python -m pytest -v
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the repository's **GPL-3.0** license (see [`LICENSE`](LICENSE)).
+By contributing, you agree that your contributions will be licensed under the repository's **MIT License** (see [`LICENSE`](LICENSE)).
