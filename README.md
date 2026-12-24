@@ -1,6 +1,6 @@
 # movie-AI
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg)](https://www.python.org/)
 [![Pydantic v2](https://img.shields.io/badge/Pydantic-v2-E92063.svg)](https://docs.pydantic.dev/)
 [![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B.svg)](https://streamlit.io/)
@@ -237,7 +237,7 @@ Contributions, bug reports, and new provider plugins are welcome! See [`CONTRIBU
 
 ## License & Attribution
 
-- **Code:** Released under the **GNU General Public License v3.0 (GPL-3.0)** — see [`LICENSE`](LICENSE).
+- **Project-owned code:** Released under the **MIT License** — see [`LICENSE`](LICENSE). Earlier versions distributed under GPL-3.0 retain their original licensing rights. Third-party software, models and assets retain their respective licenses.
 - **Model Attribution:**
   - Created using Bonsai by Prism ML (`prism-ml/Ternary-Bonsai-2-9B-gguf`, Apache-2.0).
   - Video weights by Wan Team / QuantStack / Unsloth (`unsloth/Wan2.2-TI2V-5B-GGUF`, Apache-2.0).
